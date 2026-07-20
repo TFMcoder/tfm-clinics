@@ -3,7 +3,7 @@
 One item at a time. Tick only after `python checks.py` is green (and `--launch` where marked).
 
 ## Phase 1 — Deploy
-- [ ] 1.1 Repo initialized and pushed to GitHub (`tfm-clinics`, public, branch `main`)
+- [x] 1.1 Repo initialized and pushed to GitHub (`tfm-clinics`, public, branch `main`)
 - [ ] 1.2 GitHub Pages enabled (branch `main`, root); custom domain picked up from CNAME
 - [ ] 1.3 DNS CNAME record added: host `clinics` → `<github-username>.github.io`
 - [ ] 1.4 TLS certificate provisioned; "Enforce HTTPS" enabled
